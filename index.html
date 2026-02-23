@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header class="bg-[#F4F7FF] min-h-screen">
+
+  
+    <main class="max-w-6xl mx-auto py-10 px-4">
+<div class="mb-12">
+    <h1 class="text-3xl font-bold text-center mb-10">Job Application Tracker</h1>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl s">
+            <h3 class="text-gray-500 font-medium">Total Applied</h3>
+            <p id="total-count" class="text-4xl font-bold mt-2 text-gray-800">8</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl sh">
+            <h3 class="text-gray-500 font-medium">Interview</h3>
+            <p id="interview-count" class="text-4xl font-bold mt-2 text-green-600">0</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl ">
+            <h3 class="text-gray-500 font-medium">Rejected</h3>
+            <p id="rejected-count" class="text-4xl font-bold mt-2 text-red-500">0</p>
+        </div>
+    </div>
+</div>
+  <hr class="my-5 ">
+<div class="flex justify-between items-center mb-6">
+        <h2 class="text-xl font-bold text-gray-800">Available Jobs</h2>
+        <span class="text-gray-500"><span id="section-job-count" class="font-bold">8</span> jobs</span>
+    </div>
+
+    <div class="flex gap-4 mb-8">
+        <button id="all-btn" class="px-6 py-2 bg-blue-600 text-white rounded-lg font-medium">All</button>
+        <button id="interview-btn" class="px-6 py-2 bg-gray-200 text-gray-600 rounded-lg font-medium hover:bg-gray-300">Interview</button>
+        <button id="rejected-btn" class="px-6 py-2 bg-gray-200 text-gray-600 rounded-lg font-medium hover:bg-gray-300">Rejected</button>
+    </div>
+    </main>
+    <script src="script.js"></script>
+</header>
+</body>
+</html>
